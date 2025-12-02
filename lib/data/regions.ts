@@ -1,0 +1,121 @@
+import { CloudRegion } from '@/types';
+
+export const CLOUD_REGIONS: CloudRegion[] = [
+  // AWS Regions
+  {
+    id: 'aws-us-east-1',
+    provider: 'AWS',
+    name: 'US East (N. Virginia)',
+    code: 'us-east-1',
+    coordinates: { lat: 39.0438, lon: -77.4874 },
+    serverCount: 1,
+  },
+  {
+    id: 'aws-us-west-2',
+    provider: 'AWS',
+    name: 'US West (Oregon)',
+    code: 'us-west-2',
+    coordinates: { lat: 45.5152, lon: -122.6784 },
+    serverCount: 1,
+  },
+  {
+    id: 'aws-eu-west-1',
+    provider: 'AWS',
+    name: 'Europe (Ireland)',
+    code: 'eu-west-1',
+    coordinates: { lat: 53.3498, lon: -6.2603 },
+    serverCount: 1,
+  },
+  {
+    id: 'aws-eu-central-1',
+    provider: 'AWS',
+    name: 'Europe (Frankfurt)',
+    code: 'eu-central-1',
+    coordinates: { lat: 50.1109, lon: 8.6821 },
+    serverCount: 1,
+  },
+  {
+    id: 'aws-ap-southeast-1',
+    provider: 'AWS',
+    name: 'Asia Pacific (Singapore)',
+    code: 'ap-southeast-1',
+    coordinates: { lat: 1.3521, lon: 103.8198 },
+    serverCount: 2,
+  },
+  {
+    id: 'aws-ap-northeast-1',
+    provider: 'AWS',
+    name: 'Asia Pacific (Tokyo)',
+    code: 'ap-northeast-1',
+    coordinates: { lat: 35.6762, lon: 139.6503 },
+    serverCount: 1,
+  },
+  
+  // GCP Regions
+  {
+    id: 'gcp-us-west1',
+    provider: 'GCP',
+    name: 'us-west1 (Oregon)',
+    code: 'us-west1',
+    coordinates: { lat: 45.5152, lon: -122.6784 },
+    serverCount: 1,
+  },
+  {
+    id: 'gcp-asia-southeast1',
+    provider: 'GCP',
+    name: 'asia-southeast1 (Singapore)',
+    code: 'asia-southeast1',
+    coordinates: { lat: 1.3521, lon: 103.8198 },
+    serverCount: 1,
+  },
+  {
+    id: 'gcp-asia-northeast1',
+    provider: 'GCP',
+    name: 'asia-northeast1 (Tokyo)',
+    code: 'asia-northeast1',
+    coordinates: { lat: 35.6762, lon: 139.6503 },
+    serverCount: 2,
+  },
+  {
+    id: 'gcp-asia-east2',
+    provider: 'GCP',
+    name: 'asia-east2 (Hong Kong)',
+    code: 'asia-east2',
+    coordinates: { lat: 22.3193, lon: 114.1694 },
+    serverCount: 1,
+  },
+  
+  // Azure Regions
+  {
+    id: 'azure-westeurope',
+    provider: 'Azure',
+    name: 'West Europe (Amsterdam)',
+    code: 'westeurope',
+    coordinates: { lat: 52.3676, lon: 4.9041 },
+    serverCount: 1,
+  },
+  {
+    id: 'azure-uksouth',
+    provider: 'Azure',
+    name: 'UK South (London)',
+    code: 'uksouth',
+    coordinates: { lat: 51.5074, lon: -0.1278 },
+    serverCount: 1,
+  },
+  {
+    id: 'azure-germanywestcentral',
+    provider: 'Azure',
+    name: 'Germany West Central (Frankfurt)',
+    code: 'germanywestcentral',
+    coordinates: { lat: 50.1109, lon: 8.6821 },
+    serverCount: 1,
+  },
+  {
+    id: 'azure-koreacentral',
+    provider: 'Azure',
+    name: 'Korea Central (Seoul)',
+    code: 'koreacentral',
+    coordinates: { lat: 37.5665, lon: 126.9780 },
+    serverCount: 1,
+  },
+];
